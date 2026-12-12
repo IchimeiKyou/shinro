@@ -37,14 +37,65 @@
     .tier-card.match { background: var(--match-bg); border-color: var(--match); }
     .tier-card.safe { background: var(--safe-bg); border-color: var(--safe); }
     .tier-card h3 { margin-top: 0; font-size: 1.05rem; }
-    @media print { .nav-tabs { display: none; } .page { display: block !important; page-break-after: always; } }
+    /* ===== 今日の3点（常時表示） ===== */
+    .today-strip { background: #fff7ed; border: 2px solid #ea580c; border-radius: var(--radius); padding: 1rem 1.15rem; margin-bottom: 1rem; }
+    .today-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; margin-bottom: .5rem; }
+    .today-title { font-size: 1rem; font-weight: 700; color: #9a3412; }
+    .today-date { font-size: .78rem; color: var(--text-sub); }
+    .today-date strong { color: #dc2626; font-size: .95rem; }
+    .today-list { margin: 0; padding-left: 1.25rem; font-size: .88rem; }
+    .today-list li { margin-bottom: .45rem; }
+    .today-src { margin: .6rem 0 0; font-size: .72rem; color: var(--text-sub); }
+    /* ===== カウントダウン ===== */
+    .cd-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.15rem; margin-bottom: 1rem; box-shadow: var(--shadow); }
+    .cd-title { margin: 0 0 .2rem; font-size: 1.05rem; color: var(--navy); border: none; padding: 0; }
+    .cd-sub { font-size: .8rem; color: var(--text-sub); margin-bottom: .85rem; }
+    .cd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: .75rem; }
+    .cd-week { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: .7rem .8rem; background: #fbfdff; }
+    .cd-week-final { border-left-color: #dc2626; background: #fef2f2; }
+    .cd-when { font-size: .78rem; font-weight: 700; color: var(--navy); margin-bottom: .35rem; }
+    .cd-left { display: inline-block; margin-left: .35rem; font-size: .7rem; font-weight: 600; color: #fff; background: var(--accent); border-radius: 999px; padding: .05rem .45rem; }
+    .cd-week-final .cd-left { background: #dc2626; }
+    .cd-body { font-size: .8rem; line-height: 1.55; }
+    .cd-goal { margin-top: .45rem; font-size: .76rem; color: #166534; background: #f0fdf4; border-radius: 6px; padding: .4rem .5rem; line-height: 1.6; }
+    .cd-note { font-size: .76rem; color: var(--text-sub); margin: .7rem 0 0; }
+    /* ===== 学科別 直前チェック ===== */
+    .subj-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.15rem; margin-bottom: 1rem; box-shadow: var(--shadow); }
+    .subj-title { margin: 0 0 .2rem; font-size: 1.05rem; color: var(--navy); border: none; padding: 0; }
+    .subj-sub { font-size: .8rem; color: var(--text-sub); margin-bottom: .85rem; }
+    .subj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: .75rem; }
+    .subj-item { border: 1px solid var(--border); border-radius: 8px; padding: .7rem .8rem; background: #fcfcfd; }
+    .subj-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem .4rem; margin-bottom: .4rem; }
+    .subj-name { font-size: .88rem; font-weight: 700; color: var(--navy); }
+    .subj-tag { font-size: .68rem; font-weight: 700; color: #fff; background: #64748b; border-radius: 999px; padding: .08rem .45rem; white-space: nowrap; margin-left: auto; }
+    .subj-tag.pri { background: #dc2626; }
+    .subj-item ul { margin: 0; padding-left: 1.05rem; font-size: .79rem; line-height: 1.6; }
+    .subj-item li { margin-bottom: .3rem; }
+    .subj-note { font-size: .76rem; color: var(--text-sub); margin: .7rem 0 0; }
+    /* ===== 常時表示ナビ（同ページ内アンカー） ===== */
+    .jump-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; background: #f1f5f9; border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .7rem; margin-bottom: .9rem; }
+    .jump-label { font-size: .72rem; font-weight: 700; color: var(--text-sub); margin-right: .2rem; }
+    .jump-bar a { font-size: .74rem; font-weight: 600; color: var(--navy); background: #fff; border: 1px solid #cbd5e1; border-radius: 999px; padding: .18rem .6rem; text-decoration: none; white-space: nowrap; }
+    .jump-bar a:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+    /* ===== 直前1週間 復習対照表 ===== */
+    .ck-table { width: 100%; border-collapse: collapse; font-size: .8rem; }
+    .ck-table th, .ck-table td { border: 1px solid var(--border); padding: .45rem .55rem; vertical-align: top; line-height: 1.55; text-align: left; }
+    .ck-table thead th { background: #eef2f7; color: var(--navy); font-size: .78rem; white-space: nowrap; }
+    .ck-table tbody tr:nth-child(even) { background: #fafbfc; }
+    .ck-table tbody tr:last-child { background: #fef2f2; }
+    @media print {
+      .nav-tabs { display: none; }
+      .jump-bar { display: none; }
+      .page { display: block !important; page-break-after: always; }
+      .cd-grid, .subj-grid { grid-template-columns: 1fr 1fr; }
+    }
   </style>
 </head>
 <body>
 
 <header class="site-header">
   <h1>大学進学ガイド（理系）</h1>
-  <p class="subtitle">進路分析・大学選び・受験対策・学部選び・大学生活｜令和9年度入試版（2027年4月入学）｜最終更新 2026-11-25</p>
+  <p class="subtitle">進路分析・大学選び・受験対策・学部選び・大学生活｜令和9年度入試版（2027年4月入学）｜最終更新 2026-12-12</p>
 </header>
 
 <nav class="nav-tabs" role="tablist">
@@ -57,53 +108,145 @@
 
 <main class="container">
 
-<div class="card" style="border-left:4px solid #dc2626;background:#fef2f2">
-  <p style="margin:0;font-size:.92rem"><strong>今すぐ（2026年11月下旬）：</strong>共通テストWeb出願は<strong>10月2日17:00で終了済み</strong>。今の山場は<strong>12月4日（金）10:00からの受験票取得</strong>（マイページで印刷・スマホ画面は入場不可）と、<strong>2027年1月16日（土）・17日（日）</strong>の本試験対策です。出願内容の最終確認はマイページで済ませ、以降の氏名訂正は<strong>2027年1月7日17:00〜1月26日10:00</strong>が不可期間なので注意。詳細は<a href="prep/nyushi-qa.html">入試Q&amp;A</a>と<a href="https://www.dnc.ac.jp/kyotsu/web_syutugan.html" target="_blank" rel="noopener">大学入試センター公式</a>。</p>
+<!-- ===== 常時表示ナビ（同ページ内アンカー。タブを切り替えずに飛べる） ===== -->
+<nav class="jump-bar" aria-label="このページ内の目次">
+  <span class="jump-label">このページの要点</span>
+  <a href="#sec-today">★ 今日の3点</a>
+  <a href="#sec-subj">★ 学科別チェック</a>
+  <a href="#sec-cd">★ 30日カウントダウン</a>
+  <a href="#sec-ck">★ 直前1週間 対照表</a>
+  <a href="#page-analysis">→ 進路分析</a>
+  <a href="#page-recommend">→ 大学選び</a>
+  <a href="#page-prep">→ 受験対策</a>
+</nav>
+
+<!-- ===== ① 今日の3点（常時表示） ===== -->
+<div class="today-strip" id="sec-today">
+  <div class="today-head">
+    <span class="today-title">今日やる3点</span>
+    <span class="today-date">2026年12月12日（土）時点｜共通テスト本番まで <strong>35日</strong></span>
+  </div>
+  <ol class="today-list">
+    <li><strong>受験票を今すぐ再ダウンロード。</strong>2026年12月10日、大学入試センターが「12月7日（月）以前に受験票を取得した人は必ず取り直す」と発表。紙の受験票に<strong>「令和9年度」</strong>と印刷されているか確認。昨年度の票は破棄。A4・白紙に印刷、スマホ画面は入場不可。</li>
+    <li><strong>スマホはかばんに入れない。</strong>今年度から通信機能のある電子機器は、電源を切っていても<strong>かばんに入っていないと「使用している」＝不正行為</strong>。試験場は受験票記載の場所から変更不可。</li>
+    <li><strong>1月7日（木）17:00が氏名・生年月日の訂正期限。</strong>訂正したら1月8日（金）17:00以降に受験票を取り直して印刷。登録科目は変更不可。</li>
+  </ol>
+  <p class="today-src">出典：<a href="https://www.dnc.ac.jp/news/nid00000580.html" target="_blank" rel="noopener">大学入試センター「受験票の再確認について」（2026.12.10）</a>／<a href="https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/" target="_blank" rel="noopener">令和9年度試験ページ</a></p>
 </div>
 
-<div class="quick-sec">
-  <div class="quick-sec-head">
-    <span class="qs-title">🧭 今すぐ使う4ページ</span>
-    <span class="qs-sub">共通テスト前後でいちばん開くページ（ここから直接どうぞ）</span>
+<!-- ===== ② 学科別 直前チェックリスト（常時表示） ===== -->
+<div class="subj-card" id="sec-subj">
+  <h2 class="subj-title">学科別 直前チェックリスト（共通テスト）</h2>
+  <p class="subj-sub">「直前1週間で確認する順番」に並べています。左から順に潰してください。配点・出題範囲は<a href="https://www.dnc.ac.jp/kyotsu/shiken_jouhou/r9/" target="_blank" rel="noopener">令和9年度 出題教科・科目の出題方法等</a>が一次情報です。</p>
+  <div class="subj-grid">
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">数学I・A／II・B・C</span><span class="subj-tag pri">最優先</span></div>
+      <ul>
+        <li><strong>大問1・2（小問集合）を最初に固める。</strong>ここで落とすと後半の失点が響く。毎日20分でよい。</li>
+        <li><strong>時間配分を先に決める。</strong>I・A＝70分、II・B・C＝70分。大問1つあたりの上限時間を紙に書く。</li>
+        <li><strong>選択問題は本番で変えない。</strong>数学B・Cは<strong>4項目（数列／統計的な推測／ベクトル／平面上の曲線と複素数平面）から3項目を選択</strong>。直前に選択する3項目を紙に固定し、<strong>落とす1項目だけを演習から外す</strong>。</li>
+        <li><strong>記述の練習は二次試験用に分離。</strong>共通テストはマーク式。途中式より<strong>答えの形</strong>（分数・√・場合分け）を確認。</li>
+      </ul>
+    </div>
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">英語（リーディング／リスニング）</span><span class="subj-tag pri">最優先</span></div>
+      <ul>
+        <li><strong>リーディングは時間との勝負。</strong>大問1〜3を15分で抜け、大問4以降に30分以上残す。</li>
+        <li><strong>単語は毎日、量を落とさない。</strong>直前期は新規より<strong>見出し語の確認</strong>。1日200語を高速で。</li>
+        <li><strong>リスニングは毎日1回、本番と同じ音で。</strong>読解の合間に挟むと疲れるので、朝か寝る前の固定枠に。</li>
+        <li><strong>配点の高い大問を後回しにしない。</strong>「読めば取れる」大問（図表・広告・論説）から着手する戦略も有効。</li>
+      </ul>
+    </div>
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">国語（現代文・古文・漢文）</span><span class="subj-tag">配点大</span></div>
+      <ul>
+        <li><strong>現代文は「本文の言い換え」を探す。</strong>選択肢は本文の言い換えになっているものが正解。自分の意見で選ばない。</li>
+        <li><strong>古文は単語＋敬語＋主語。</strong>この3つで大半が解ける。助動詞の接続は表で確認。</li>
+        <li><strong>漢文は句形の暗記で点になる。</strong>返り点・置き字・再読文字・否定形を直前に総確認。</li>
+        <li><strong>時間配分：現代文2問で50分、古文15分、漢文15分、見直し10分（合計90分）。</strong></li>
+      </ul>
+    </div>
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">理科（物理／化学／生物）</span><span class="subj-tag">選択</span></div>
+      <ul>
+        <li><strong>物理：公式の「使う条件」を言えるか。</strong>運動方程式・エネルギー保存・電磁誘導の3本柱。単位で検算する。</li>
+        <li><strong>化学：計算問題（mol・濃度・中和）を毎日。</strong>無機・有機の暗記は一問一答で直前に詰める。</li>
+        <li><strong>実験・図表問題は必ず出る。</strong>「この操作の目的は何か」を説明できるようにしておく。</li>
+        <li><strong>基礎科目を選んだ場合も油断しない。</strong>生物基礎・化学基礎・物理基礎は範囲が狭い分、満点近くが要求される。</li>
+      </ul>
+    </div>
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">地歴・公民（1科目）</span><span class="subj-tag">暗記</span></div>
+      <ul>
+        <li><strong>理系は「公共・政治経済」が最短。</strong>範囲が狭く、時事と結びつく。</li>
+        <li><strong>日本史探究・世界史探究を選んだ場合</strong>は、年表と地図をセットで確認。直前期は<strong>一問一答＋正誤問題</strong>のみ。</li>
+        <li><strong>資料問題（グラフ・写真）は毎年出る。</strong>「なぜこの数値か」を説明できるように。</li>
+      </ul>
+    </div>
+    <div class="subj-item">
+      <div class="subj-head"><span class="subj-name">情報I</span><span class="subj-tag">得点源</span></div>
+      <ul>
+        <li><strong>100点満点・範囲が明確。</strong>ここで落とすのはもったいない。2進数・論理演算・プログラミング（擬似言語）の3点。</li>
+        <li><strong>擬似言語はトレースできるか。</strong>変数の値を1行ずつ紙に書いて追う練習を3問。</li>
+        <li><strong>ネットワーク・セキュリティの用語</strong>（暗号化・認証・DNS等）を一問一答で確認。</li>
+      </ul>
+    </div>
   </div>
-  <div class="quick-grid">
-    <a class="quick-card" href="prep/mochimono.html">
-      <span class="qc-icon">🎒</span>
-      <span class="qc-title">持ち物・当日シミュレーション<span class="new-badge">NEW</span></span>
-      <span class="qc-desc">前日と当日の動き・印刷して使えるチェックリスト</span>
-      <span class="qc-go">開く →</span>
-    </a>
-    <a class="quick-card" href="prep/jiko-saiten.html">
-      <span class="qc-icon">🎯</span>
-      <span class="qc-title">自己採点 → 出願校決定<span class="new-badge">NEW</span></span>
-      <span class="qc-desc">1/17・18の採点から判定の読み方、1/25の出願まで</span>
-      <span class="qc-go">開く →</span>
-    </a>
-    <a class="quick-card" href="prep/kyotsu-riyo-vs-ippan.html">
-      <span class="qc-icon">⚖️</span>
-      <span class="qc-title">共テ利用 vs 一般方式<span class="new-badge">NEW</span></span>
-      <span class="qc-desc">どちらで出すか・併願の組み方の判断基準</span>
-      <span class="qc-go">開く →</span>
-    </a>
-    <a class="quick-card" href="prep/hiyo-calendar.html">
-      <span class="qc-icon">💰</span>
-      <span class="qc-title">費用の支払いカレンダー<span class="new-badge">NEW</span></span>
-      <span class="qc-desc">検定料から入学手続金までの時期と重なり</span>
-      <span class="qc-go">開く →</span>
-    </a>
-  </div>
+  <p class="subj-note">科目別の詳しい対策は <a href="prep/mathematics.html">数学</a>／<a href="prep/english.html">英語</a>／<a href="prep/kokugo.html">国語・地歴・情報</a>／<a href="prep/physics.html">物理</a>／<a href="prep/chemistry.html">化学</a> に分けてあります（このページ内のタブからも移動できます）。</p>
 </div>
 
-<div class="quick-bar">
-  <div class="quick-bar-inner">
-    <span class="quick-bar-label">ショートカット</span>
-    <a href="prep/mochimono.html">🎒 持ち物</a>
-    <a href="prep/jiko-saiten.html">🎯 自己採点</a>
-    <a href="prep/kyotsu-riyo-vs-ippan.html">⚖️ 共テ利用vs一般</a>
-    <a href="prep/hiyo-calendar.html">💰 費用カレンダー</a>
-    <a href="prep/nyushi-qa.html">❓ 入試Q&amp;A</a>
-    <a href="prep/index.html">📚 受験対策一覧</a>
+<!-- ===== ③ 共通テスト直前 30日カウントダウン（常時表示） ===== -->
+<div class="cd-card" id="sec-cd">
+  <h2 class="cd-title">共通テスト直前 30日カウントダウン</h2>
+  <p class="cd-sub">「いつ・何を・どこまで」を1枚で。各週の右側がその週の<strong>到達目標</strong>です。</p>
+  <div class="cd-grid">
+    <div class="cd-week">
+      <div class="cd-when">12/12（土）〜12/18（金）<span class="cd-left">あと35〜29日</span></div>
+      <div class="cd-body"><strong>受験票の再確認と弱点の棚卸し。</strong>受験票を再DLして「令和9年度」を確認。11月模試の失点を分野別に数え、いちばん多い分野を1つに絞る。</div>
+      <div class="cd-goal">□ 受験票を印刷し直した<br>□ 失点分野トップ3を紙に書いた</div>
+    </div>
+    <div class="cd-week">
+      <div class="cd-when">12/19（土）〜12/31（木）<span class="cd-left">あと28〜16日</span></div>
+      <div class="cd-body"><strong>分野別の穴埋め。</strong>絞った分野の教科書＋問題集を1周。数学は大問1〜2（小問集合）だけを毎日20分。英語は単語を毎日、理科は計算問題だけを連続で。</div>
+      <div class="cd-goal">□ 苦手分野を1周した<br>□ 数学の小問集合で7割<br>□ 単語帳を1周した</div>
+    </div>
+    <div class="cd-week">
+      <div class="cd-when">1/1（金）〜1/9（土）<span class="cd-left">あと15〜7日</span></div>
+      <div class="cd-body"><strong>年度別の過去問（本番形式）。</strong>時間を計って解き、点ではなく<strong>時間配分</strong>を記録。1/7（木）17:00までに氏名・生年月日の訂正を済ませる。</div>
+      <div class="cd-goal">□ 過去問3年分を本番時刻で解いた<br>□ 大問ごとの所要時間を書いた<br>□ 訂正手続きを終えた</div>
+    </div>
+    <div class="cd-week">
+      <div class="cd-when">1/10（日）〜1/15（金）<span class="cd-left">あと6〜1日</span></div>
+      <div class="cd-body"><strong>新規を増やさない。</strong>解き直しと暗記の確認だけ。持ち物を前日にまとめ、会場までの経路を実際に確認。睡眠を本番時刻に合わせる。</div>
+      <div class="cd-goal">□ 解き直しノートだけを見た<br>□ 持ち物を1か所にまとめた<br>□ 会場までの時間を確認した</div>
+    </div>
+    <div class="cd-week cd-week-final">
+      <div class="cd-when">1/16（土）・1/17（日）<span class="cd-left">本試験</span></div>
+      <div class="cd-body"><strong>当日は復習しない。</strong>1日目が終わったら答え合わせをしない。翌日の科目の最終確認のみ。追・再試験は1/23（土）・24（日）。</div>
+      <div class="cd-goal">□ 受験票・筆記用具・時計<br>□ スマホはかばんの外に出さない<br>□ 1日目の自己採点は1/18まで待つ</div>
+    </div>
   </div>
+  <p class="cd-note">※ 1/18（日）以降の自己採点→出願校決定は<a href="prep/jiko-saiten.html">自己採点ガイド</a>、国公立出願（1/25〜2/3）は<a href="prep/nyushi-calendar-2027.html">入試カレンダー</a>へ。</p>
+</div>
+
+<!-- ===== ④ 直前1週間 復習対照表（常時表示） ===== -->
+<div class="cd-card" id="sec-ck">
+  <p class="cd-sub">「その日にどの科目を、何分、何で確認するか」だけを見る表です。<strong>新しい教材は開かない</strong>前提で組んでいます。1/10は共通テストの<strong>同日（1/16・17）と同じ曜日配置</strong>なので、この週で生活リズムを本番に寄せます。</p>
+  <div class="table-wrap">
+    <table class="ck-table">
+      <thead><tr><th>日付</th><th>午前（集中枠）</th><th>午後（確認枠）</th><th>その日の完了条件</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1/9（土）</strong></td><td>数学I・A 大問1〜2だけ 60分</td><td>英語リスニング1回＋単語200語</td><td>小問集合で7割／聞き取りの取りこぼしを1つ特定</td></tr>
+        <tr><td><strong>1/10（日）</strong></td><td>国語 現代文1問を本番時間で</td><td>古文単語・句形の総確認</td><td>現代文の時間超過を記録／漢文句形を言える</td></tr>
+        <tr><td><strong>1/11（月）</strong></td><td>数学II・B・C 大問1〜2 60分</td><td>選択問題（確率/整数・ベクトル/数列）の最終決定</td><td>選択科目を紙に書いて固定</td></tr>
+        <tr><td><strong>1/12（火）</strong></td><td>理科① 計算問題のみ60分</td><td>理科① 一問一答（無機・有機 or 公式条件）</td><td>計算ミスの型（単位・有効数字）を1つ潰す</td></tr>
+        <tr><td><strong>1/13（水）</strong></td><td>英語リーディング1年分を本番時間で</td><td>地歴・公民 or 理科② の一問一答</td><td>大問ごとの所要時間を書く</td></tr>
+        <tr><td><strong>1/14（木）</strong></td><td>情報I 擬似言語トレース3問</td><td>数学の解き直しノートだけ</td><td>トレースを紙に出して全問一致</td></tr>
+        <tr><td><strong>1/15（金）</strong></td><td><strong>新規ゼロ。</strong>解き直しノート通読</td><td>持ち物・会場経路・起床時刻の最終確認</td><td>持ち物を1か所にまとめ、就寝時刻を決める</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="cd-note">□ 1日1科目に絞る（詰め込むと翌日に残らない）　□ 記録するのは「点」ではなく「時間配分とミスの型」　□ 1/7（木）17:00までに氏名・生年月日の訂正、1/8（金）17:00以降に受験票を取り直す。</p>
 </div>
 
 <!-- PAGE 1 -->
@@ -227,7 +370,7 @@
   </div>
   <p><a href="prep/shutsugan-checklist.html">→ 出願チェックリスト</a>　<a href="prep/nyushi-calendar-2027.html">→ 2027地元大学カレンダー</a>　<a href="prep/hiyo-shogakukin.html">→ 費用・奨学金</a></p>
   <p><a href="prep/jiko-saiten.html">→ 共通テスト自己採点から出願校決定まで</a>　<a href="prep/kyotsu-riyo-vs-ippan.html">→ 共テ利用方式と一般方式の違い</a></p>
-  <p><a href="universities/index.html"><strong>→ 大学一覧ページ（全49校）</strong></a></p>
+  <p><a href="universities/index.html"><strong>→ 大学一覧ページ（全56校）</strong></a></p>
 
   <div class="tier-card challenge">
     <h3><span class="badge challenge">最上位挑戦</span> 校内上位・模試で十分な根拠がある場合</h3>
@@ -250,7 +393,7 @@
       <a class="uni-link" href="universities/nagoya-city-u.html">名古屋市立大学<span class="sub">2027年4月 理学部へ名称変更・定員90名</span></a>
       <a class="uni-link" href="universities/tut.html">豊橋技術科学大学<span class="sub">2027年度 学際共創課程へ改組</span></a>
     </div>
-    <p class="tier-note">衣台高校の直近資料に合格実績の記載なし。ここだけで受験計画を組まず、現実的な本命・確保校を必ず併願。</p>
+    <p class="tier-note">衣台高校の直近資料に合格実績の記載なし。<strong>この帯は「挑戦枠」</strong>で、併願計画の中心には置かない。現実的な本命・確保校を必ず別に用意する。</p>
   </div>
 
   <div class="tier-card match">
@@ -295,45 +438,46 @@
       <a class="uni-link" href="universities/gifu-shotoku.html">岐阜聖徳学園大学<span class="sub">教育・保育系に強い</span></a>
       <a class="uni-link" href="universities/shizuoka-sangyo.html">静岡産業大学<span class="sub">1科目から受験可</span></a>
       <a class="uni-link" href="universities/shizuoka-eiwa.html">静岡英和学院大学<span class="sub">静岡市葵区｜少人数</span></a>
+      <a class="uni-link" href="universities/aichi-shukutoku.html">愛知淑徳大学<span class="sub">全問マーク式・5日間から選択｜データサイエンス専攻</span></a>
+      <a class="uni-link" href="universities/nagoya-gakuin-u.html">名古屋学芸大学<span class="sub">管理栄養・看護｜化学・生物が得点源</span></a>
+      <a class="uni-link" href="universities/nagoya-bunri.html">名古屋文理大学<span class="sub">情報メディア・健康栄養｜2科目型あり</span></a>
+      <a class="uni-link" href="universities/seijoh-u.html">星城大学<span class="sub">リハビリ・経営｜東海市</span></a>
     </div>
     <p class="tier-note">理工系なら中部大・大同大を本命候補、愛知産業大などを確保候補として過去問比較。名古屋商科大は経営系中心で、理工志望の本命にはしない。共通テスト利用だけでなく一般2科目・3科目方式も確認。</p>
   </div>
 
-  <h2>追加したい「学校と相性のよい」候補</h2>
-  <p>既存36校に加え、偏差値だけでなく<strong>通学圏・入試方式・学びたい分野</strong>から次の4校も比較対象に入れる価値があります。いずれも2027年度の公式入試情報が公開されています。</p>
+  <h2>上の3層に入れていない候補（3校）</h2>
+  <p>挑戦・本命・確保の3層（愛知淑徳大・名古屋学芸大・名古屋文理大・星城大などは各層のカードに掲載済み）とは別に、<strong>分野を限定した受け皿</strong>として次の3校を比較対象に入れておくと安全です。いずれも2027年度の公式入試情報が公開されており、学内に個別ページも用意しました。</p>
   <div class="table-wrap">
     <table>
       <thead><tr><th>大学</th><th>向く分野</th><th>この生徒との相性</th><th>位置づけ</th></tr></thead>
       <tbody>
         <tr>
-          <td><a href="https://www.nagoya-bunri.ac.jp/admission/outline/" target="_blank" rel="noopener">名古屋文理大学</a></td>
-          <td>情報メディア・健康栄養・フード</td>
-          <td>情報を選べる一般入試があり、2科目型・3科目型・共通テスト利用を組み合わせやすい</td>
-          <td>本命〜確保候補</td>
-        </tr>
-        <tr>
-          <td><a href="https://uhe.ac.jp/exam/entrance/environment.html" target="_blank" rel="noopener">人間環境大学</a></td>
-          <td>環境科学・生態・人間/動物行動</td>
-          <td>衣台高校の進路資料にも実績あり。2027年4月に人間・動物行動科学科を新設</td>
-          <td>本命〜確保候補</td>
-        </tr>
-        <tr>
-          <td><a href="https://www.nagoya-su.ac.jp/admissions/" target="_blank" rel="noopener">名古屋産業大学</a></td>
+          <td><a href="universities/nagoya-sangyo-u.html">名古屋産業大学</a></td>
           <td>現代ビジネス・データ活用・SDGs</td>
           <td>面接型の総合型選抜と一般選抜があり、理工に限定しない場合の現実的な選択肢</td>
           <td>確保候補</td>
         </tr>
         <tr>
-          <td><a href="https://seijoh-u-yume-jitsugen.net/admission/schedule/" target="_blank" rel="noopener">星城大学</a></td>
-          <td>リハビリテーション・経営</td>
-          <td>医療・健康または経営に関心がある場合。総合型、一般、共通テスト利用から選べる</td>
-          <td>学部適性を確認して本命候補</td>
+          <td><a href="universities/fujita-hu.html">藤田医科大学</a></td>
+          <td>医工共創・臨床検査・放射線・臨床工学・看護</td>
+          <td>医療系の資格職と医療×工学の境界領域。共通テストの比重が大きく、理系科目の完成度が問われるため<strong>挑戦枠</strong>。豊明市で通学圏</td>
+          <td>挑戦（実力相応には置かない）</td>
+        </tr>
+        <tr>
+          <td><a href="universities/nagoya-gaigo.html">名古屋外国語大学</a></td>
+          <td>外国語・国際・観光</td>
+          <td>理系から文系領域へ舵を切る場合の受け皿。英語の運用能力を伸ばしたい場合</td>
+          <td>分野転換を考える場合のみ</td>
         </tr>
       </tbody>
     </table>
   </div>
   <div class="insight">
-    <strong>理工系の現実的な組み方（例）：</strong>上位挑戦＝愛知工業大/名城大、本命＝中部大/大同大、確保＝愛知産業大/名古屋文理大。環境・生物なら人間環境大、医療なら星城大も比較します。最終区分は10〜11月の過去問得点で入れ替えてください。
+    <strong>「進学校」との差を数字で確認しておく：</strong>豊田市内の県立進学校（豊田西高）の令和7年度合格者数は、南山大148名・名城大258名・名工大28名・名大49名・国公立合計252名（国立203＋公立49）です。衣台高校は4年制大学合格者が<strong>3年合計で75名</strong>なので、<strong>同じ「東海圏の私大」でも合格者数の桁が1つ違う</strong>と理解してください。上の追加候補は「豊田西の生徒が受ける大学」ではなく、<strong>衣台から現実に届く範囲</strong>で選んでいます。
+  </div>
+  <div class="insight">
+    <strong>理工系の現実的な組み方（例）：</strong>挑戦＝愛知工業大/名城大、本命＝中部大/大同大/愛知淑徳大（データサイエンス）、確保＝愛知産業大/名古屋文理大/名古屋産業大。環境・生物なら人間環境大、医療なら星城大・名古屋学芸大も比較します。最終区分は過去問得点で入れ替えてください。
   </div>
 
   <h2>2027年度 最新情報（各大学の変更点）</h2>
@@ -409,8 +553,11 @@
     <table>
       <thead><tr><th>時期</th><th>内容</th></tr></thead>
       <tbody>
-        <tr><td>2026年12月4日（金）10:00〜</td><td>共通テスト受験票の取得（マイページで印刷。今ここ）</td></tr>
+        <tr><td>2026年12月4日（金）10:00〜</td><td>共通テスト受験票の取得（マイページで印刷）</td></tr>
+        <tr><td>2026年12月10日</td><td><strong>受験票の再確認が発表（今ここ）。</strong>昨年度も出願サイトを使った人で12月7日以前に取得した人は再ダウンロードし、「令和9年度」表示を確認。昨年度の票は使用不可</td></tr>
+        <tr><td>2027年1月7日（木）17:00</td><td>受験票の氏名・生年月日の訂正締切（訂正後は1月8日17:00以降に再印刷）</td></tr>
         <tr><td>2027年1月16日（土）・17日（日）</td><td>大学入学共通テスト本試験</td></tr>
+        <tr><td>2027年1月23日（土）・24日（日）</td><td>共通テスト 追試験・再試験</td></tr>
         <tr><td>2027年1月25日〜2月3日</td><td>国公立大学 一般選抜の出願（例年枠）</td></tr>
         <tr><td>2027年2月25日（木）以降</td><td>国公立大学 前期日程</td></tr>
         <tr><td>2027年2〜3月</td><td>私立大学 一般入試（大学により異なる）</td></tr>
@@ -427,13 +574,13 @@
 
   <div class="prep-grid">
     <a class="prep-link" href="prep/nyushi-qa.html">❓ 入試の仕組み・Q&amp;A<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">共テ流れ・出願回数・費用 ← まずここ</span></a>
-    <a class="prep-link" href="prep/schedule.html">📅 2027年入試までのスケジュール<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">2026年11月末から本番まで・直前期計画</span></a>
+    <a class="prep-link" href="prep/schedule.html">📅 2027年入試までのスケジュール<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">2026年12月中旬から本番まで・直前期計画</span></a>
     <a class="prep-link" href="prep/shutsugan-checklist.html">✅ 出願チェックリスト<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">親子の分担・郵送・支払・受験票</span></a>
     <a class="prep-link" href="prep/nyushi-calendar-2027.html">🗓️ 地元大学入試カレンダー<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">愛知の主な大学・2027年度日程</span></a>
-    <a class="prep-link" href="prep/jiko-saiten.html">🧮 自己採点→出願校決定<span class="new-badge">NEW</span><span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">1/18採点・判定の読み方・1/25出願</span></a>
-    <a class="prep-link" href="prep/kyotsu-riyo-vs-ippan.html">⚖️ 共テ利用 vs 一般方式<span class="new-badge">NEW</span><span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">どちらで出すか・併願の組み方</span></a>
-    <a class="prep-link" href="prep/mochimono.html">🎒 持ち物・当日シミュレーション<span class="new-badge">NEW</span><span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">印刷用チェックリスト・前日と当日の動き</span></a>
-    <a class="prep-link" href="prep/hiyo-calendar.html">🧾 費用の支払いカレンダー<span class="new-badge">NEW</span><span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">検定料・入学手続金の時期と重なり</span></a>
+    <a class="prep-link" href="prep/jiko-saiten.html">🧮 自己採点→出願校決定<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">1/18採点・判定の読み方・1/25出願</span></a>
+    <a class="prep-link" href="prep/kyotsu-riyo-vs-ippan.html">⚖️ 共テ利用 vs 一般方式<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">どちらで出すか・併願の組み方</span></a>
+    <a class="prep-link" href="prep/mochimono.html">🎒 持ち物・当日シミュレーション<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">印刷用チェックリスト・前日と当日の動き</span></a>
+    <a class="prep-link" href="prep/hiyo-calendar.html">🧾 費用の支払いカレンダー<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">検定料・入学手続金の時期と重なり</span></a>
     <a class="prep-link" href="prep/hiyo-shogakukin.html">💴 費用・奨学金<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">4年間総額・給付と貸与・家庭会議</span></a>
     <a class="prep-link" href="prep/mathematics.html">📐 数学<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">ⅠA・ⅡBC・Ⅲ / 分野別目標</span></a>
     <a class="prep-link" href="prep/physics.html">⚡ 物理<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">解き方の型・ありがちミス</span></a>
@@ -443,17 +590,17 @@
     <a class="prep-link" href="prep/niji-shiken.html">📝 二次試験・記述対策<span style="display:block;font-weight:400;font-size:.75rem;color:var(--text-sub)">答案の書き方・部分点戦略・共テ後5週間</span></a>
   </div>
 
-  <h2>2026年11月末からやること</h2>
+  <h2>2026年12月中旬からやること</h2>
   <div class="card">
-    <p style="font-size:.9rem;margin-bottom:.75rem">過ぎた春・夏・出願期の理想計画ではなく、残り約2か月で優先する内容です。<a href="prep/schedule.html"><strong>→ 週単位の詳細へ</strong></a></p>
+    <p style="font-size:.9rem;margin-bottom:.75rem">過ぎた春・夏・出願期の理想計画ではなく、残り約1か月で優先する内容です。<a href="prep/schedule.html"><strong>→ 週単位の詳細へ</strong></a></p>
     <div class="table-wrap">
       <table style="font-size:.88rem">
         <thead><tr><th>時期</th><th>最初にやること</th></tr></thead>
         <tbody>
-          <tr><td>11月末〜12月上旬</td><td>マイページで出願内容・受験教科を最終確認。12月4日10:00に受験票を取得して印刷し、会場・時間を家族と共有</td></tr>
+          <tr><td>12月中旬</td><td><strong>12月10日の公告どおり受験票を取り直して再印刷（12/7以前取得分が対象、「令和9年度」表示を確認）</strong>。会場・集合時刻・受験教科を家族と共有。氏名・生年月日に誤りがあれば1月7日17:00までに訂正</td></tr>
           <tr><td>12月</td><td>共通テスト実戦セットを週1回本番時間で解き、間違い直しと時間配分を固定。新教材は増やさない</td></tr>
           <tr><td>12月下旬〜1月15日</td><td>苦手2科目に絞って標準問題の取りこぼしを潰す。体調管理と生活リズムを本番時刻に合わせる</td></tr>
-          <tr><td>2027年1月16・17日</td><td>共通テスト本番→当日中に自己採点→私大一般・国公立出願と二次対策へ即切り替え</td></tr>
+          <tr><td>2027年1月16・17日</td><td>共通テスト本番→<strong>1/16夜は解答の転記のみ</strong>→1/18に自己採点→私大一般・国公立出願と二次対策へ即切り替え</td></tr>
           <tr><td>1月25日〜2月3日</td><td>国公立大学 一般選抜の出願。共通テストの点数を見て前期・後期の出願校を最終決定</td></tr>
         </tbody>
       </table>
@@ -711,7 +858,7 @@
     </ul>
   </section>
   <p>本資料は進路指導の参考用です。入試要項・配点は必ず各大学の最新公式情報で確認してください。</p>
-  <p>作成：令和7年度｜令和9年度入試向けに2026年11月25日更新</p>
+  <p>作成：令和7年度｜令和9年度入試向けに2026年12月12日更新</p>
 </footer>
 
 <script>

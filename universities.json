@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.1.0",
-    "updated_at": "2026-11-25",
+    "version": "1.2.0",
+    "updated_at": "2026-12-12",
     "description": "理系進路向け大学データ（2027年度入試情報つき。受験情報は必ず最新募集要項で確認）"
   },
   "universities": [
@@ -3877,6 +3877,566 @@
           {
             "title": "愛知学泉大学 入試情報",
             "url": "https://www.aichi-gakusen.ac.jp/admission/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aichi-shukutoku",
+      "name": "愛知淑徳大学",
+      "name_en": "Aichi Shukutoku University",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県長久手市（星が丘キャンパス）",
+      "official_url": "https://www.aasa.ac.jp/",
+      "admissions_url": "https://www.aasa.ac.jp/welcome/exam/ippan.html",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3390/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "人間情報学部 人間情報学科",
+          "departments": [
+            "感性工学専攻",
+            "データサイエンス専攻",
+            "数学・情報教員養成専攻"
+          ],
+          "description": "文系の枠に置かれることが多いが、データサイエンス専攻は数学・統計・プログラミングを扱う理系寄りの学び。数学・情報教員養成専攻は高校「数学」の履修（数学I・II・III・A・B・C）が出願資格。"
+        },
+        {
+          "name": "健康医療科学部",
+          "departments": [
+            "看護学科",
+            "理学療法学専攻",
+            "作業療法学専攻",
+            "臨床検査学専攻",
+            "医療貢献学科"
+          ],
+          "description": "医療系の資格職を目指す場合の選択肢。理系科目（生物・化学）の基礎が活きる。"
+        },
+        {
+          "name": "食健康科学部",
+          "departments": [
+            "食健康学科",
+            "管理栄養士専攻"
+          ],
+          "description": "管理栄養士を目指すルート。化学・生物の素養が必要。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試（前期・後期）は本学独自試験を行わず、共通テストの成績のみで合否判定。",
+        "second_exam": "一般入試は全問マーク式。国語・英語・数学・地歴（日本史探究／世界史探究）・理科（生物基礎／化学基礎／物理基礎）から自由選択。前期3教科型・前期2教科型は同一日程・同一問題で、1日に両方式へ出願可（2教科型は3教科型の高得点2教科を採用）。",
+        "ratio": "前期3教科型／前期2教科型／共通テストプラス型（本学独自試験1教科＋共通テスト2教科）。",
+        "notes": "2027年度一般入試：出願 2027年1月6日（水）〜1月20日（水）消印有効（持参受付は1月21日のみ）。試験日 2月1日（月）・2日（火）・4日（木）・5日（金）・6日（土）の5日間から自由選択・全日程併願可。合格発表 2月17日（水）、第1次手続 2月24日（水）、第2次手続 3月10日（水）。検定料は初回25,000円、2回目以降5,000円。CEFR B2以上の英語資格で英語がみなし満点。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試（前期3教科型・前期2教科型）",
+          "description": "全問マーク式・5日間から選べる。1日1学科だが、試験日が違えば複数学科・専攻の併願が可能。"
+        },
+        {
+          "name": "共通テストプラス型",
+          "description": "本学独自試験1教科＋共通テスト2教科。前期3教科型／2教科型と同時出願が必要（単独・追加出願は不可）。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "本学独自試験なし。共通テストの成績のみで判定。"
+        }
+      ],
+      "features": "豊田市から名鉄・地下鉄経由で通学圏。理系科目の受験生には「データサイエンス専攻」「数学・情報教員養成専攻」「健康医療科学部」が現実的な接点。全問マーク式で、5日間から日程を選べるため併願の組みやすさが際立つ。",
+      "career": "医療系資格職（看護・理学療法・臨床検査・管理栄養）と教員（数学・情報）のルートが明確。文系学部は金融・サービス・教育系が中心。",
+      "references": [
+        {
+          "title": "愛知淑徳大学 2027年度 一般入試と出願について",
+          "url": "https://www.aasa.ac.jp/welcome/exam/ippan.html"
+        },
+        {
+          "title": "愛知淑徳大学 2027年度 共通テスト利用入試",
+          "url": "https://www.aasa.ac.jp/welcome/exam/kyotsu.html"
+        },
+        {
+          "title": "愛知淑徳大学 公式サイト",
+          "url": "https://www.aasa.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "一般入試の出願は2027年1月6日（水）〜1月20日（水）消印有効。",
+          "試験日は2月1日・2日・4日・5日・6日の5日間で自由選択、全日程併願可。",
+          "数学・情報教員養成専攻は高校「数学I・II・III・A・B・C」の履修が出願資格。"
+        ],
+        "sources": [
+          {
+            "title": "愛知淑徳大学 2027年度 一般入試と出願について",
+            "url": "https://www.aasa.ac.jp/welcome/exam/ippan.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fujita-hu",
+      "name": "藤田医科大学",
+      "name_en": "Fujita Health University",
+      "tier": "CHALLENGE",
+      "type": "私立",
+      "location": "愛知県豊明市",
+      "official_url": "https://www.fujita-hu.ac.jp/",
+      "admissions_url": "https://exam.fujita-hu.ac.jp/we27/g01_guidebook.html",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3548/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "医学部 医工共創学科",
+          "departments": [
+            "医工共創学科"
+          ],
+          "description": "医学と工学の境界領域（医療機器・生体情報・AI診断支援など）を扱う新しい学科。共通テストの比重が大きく、理系科目の完成度が問われる。"
+        },
+        {
+          "name": "医療科学部",
+          "departments": [
+            "臨床検査学科",
+            "放射線学科",
+            "臨床工学科",
+            "医療データサイエンス学科"
+          ],
+          "description": "医療系資格とデータ系の両方に接続。豊明キャンパスで病院実習と一体になった教育を行う。"
+        },
+        {
+          "name": "保健衛生学部",
+          "departments": [
+            "看護学科",
+            "リハビリテーション学科",
+            "医療福祉学科"
+          ],
+          "description": "看護・リハビリの資格職ルート。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "学部・学科ごとに学生募集要項が分かれており、共通テストの必要教科数・配点も異なる。",
+        "second_exam": "医学部医学科の一般入試は1次（学科試験）と2次（面接）の2段階。会場は東京・名古屋・大阪から選択。",
+        "ratio": "共通テスト利用入試と一般入試で配点が大きく異なるため、必ず学部別の募集要項で確認。",
+        "notes": "2027年度学生募集要項は医学部（医学科／医工共創学科）・医療科学部・保健衛生学部の3本に分かれて公開されている。日程・科目・配点は要項PDFで確認すること（本ページでは未確定の日程を掲載しない）。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "学科試験＋面接。医学部医学科は1次と2次の2段階選抜。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの成績を中心に判定。学部・学科で必要教科が異なる。"
+        },
+        {
+          "name": "共通テストプラス入試（医療科学部）",
+          "description": "共通テストに本学独自の評価を加える方式。詳細は学部別募集要項で確認。"
+        }
+      ],
+      "features": "豊明市に隣接する大学病院を持ち、医療系の実習環境が非常に強い。衣台高校の3年間資料には合格者記載がないため、本ページでは「挑戦校」として扱い、日程は公式要項で確認する方針。",
+      "career": "医師・看護師・臨床検査技師・放射線技師・臨床工学技士など資格職が中心。医療データサイエンス学科は医療×データの職種に接続。",
+      "references": [
+        {
+          "title": "藤田医科大学 2027年度学生募集要項",
+          "url": "https://exam.fujita-hu.ac.jp/we27/g01_guidebook.html"
+        },
+        {
+          "title": "藤田医科大学 受験生サイト",
+          "url": "https://www.fujita-hu.ac.jp/admission/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "2027年度学生募集要項は医学部・医療科学部・保健衛生学部の3本構成で公開中。",
+          "日程・科目・配点は学部ごとに異なるため、必ず該当学部の要項PDFを確認する。"
+        ],
+        "sources": [
+          {
+            "title": "藤田医科大学 学生募集要項",
+            "url": "https://exam.fujita-hu.ac.jp/we27/g01_guidebook.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nagoya-gaigo",
+      "name": "名古屋外国語大学",
+      "name_en": "Nagoya University of Foreign Studies",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県日進市",
+      "official_url": "https://www.nufs.ac.jp/",
+      "admissions_url": "https://www.nufs.ac.jp/admissions/",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3510/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "外国語学部",
+          "departments": [
+            "英米語学科",
+            "フランス語学科",
+            "ドイツ語学科",
+            "中国語学科",
+            "スペイン語学科",
+            "日本語学科"
+          ],
+          "description": "語学を軸にした学部。理系から文転気味に進む場合の受け皿になる。"
+        },
+        {
+          "name": "世界共生学部",
+          "departments": [
+            "世界共生学科"
+          ],
+          "description": "国際関係・地域研究・開発を横断。英語運用能力が前提。"
+        },
+        {
+          "name": "現代国際学部",
+          "departments": [
+            "現代国際学科"
+          ],
+          "description": "ビジネス・観光・グローバル人材系。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試あり。英語の比重が高い方式が中心。",
+        "second_exam": "一般入試は英語＋国語（または他1科目）型が基本。英語資格による加点・みなし満点制度の有無は年度で変わる。",
+        "ratio": "方式により英語の配点が大きく異なる。",
+        "notes": "2027年度の出願期間・試験日・検定料は必ず公式の入試要項で確認すること（本ページでは未確認の日程を掲載しない）。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "英語を軸にした学科試験。複数日程あり。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの英語・国語などの成績で判定。"
+        },
+        {
+          "name": "総合型・推薦型",
+          "description": "語学適性・面接を重視する方式。"
+        }
+      ],
+      "features": "日進市に所在し、名古屋市東部・豊田市方面から通学可能。英語の運用能力を伸ばしたい場合の選択肢で、理系から文系領域へ舵を切るケースの受け皿になる。",
+      "career": "語学力を活かした貿易・観光・航空・教育系が中心。",
+      "references": [
+        {
+          "title": "名古屋外国語大学 入試情報",
+          "url": "https://www.nufs.ac.jp/admissions/"
+        },
+        {
+          "title": "名古屋外国語大学 公式サイト",
+          "url": "https://www.nufs.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "日程・科目・検定料は公式入試要項で確認する。"
+        ],
+        "sources": [
+          {
+            "title": "名古屋外国語大学 入試情報",
+            "url": "https://www.nufs.ac.jp/admissions/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nagoya-gakuin-u",
+      "name": "名古屋学芸大学",
+      "name_en": "Nagoya University of Arts and Sciences",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県日進市",
+      "official_url": "https://www.nuas.ac.jp/",
+      "admissions_url": "https://www.nuas.ac.jp/admissions/",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3511/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "管理栄養学部",
+          "departments": [
+            "管理栄養学科"
+          ],
+          "description": "管理栄養士養成。化学・生物の基礎が直接必要になる、理系に最も近い学部。"
+        },
+        {
+          "name": "看護学部",
+          "departments": [
+            "看護学科"
+          ],
+          "description": "看護師・保健師の資格職ルート。"
+        },
+        {
+          "name": "メディア造形学部",
+          "departments": [
+            "映像メディア学科",
+            "デザイン学科",
+            "ファッション造形学科"
+          ],
+          "description": "デザイン・映像系。実技系の入試方式がある点に注意。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試あり。管理栄養・看護は理科の基礎科目を必要とする方式がある。",
+        "second_exam": "一般入試は学科試験型と実技型（メディア造形）に分かれる。",
+        "ratio": "学部で方式が大きく異なる。",
+        "notes": "2027年度の日程・科目・検定料は公式の入試要項で確認すること。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "学科試験型。管理栄養・看護は理科基礎を含む方式がある。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの成績で判定。"
+        },
+        {
+          "name": "総合型・推薦型",
+          "description": "面接・書類中心。管理栄養・看護は適性重視。"
+        }
+      ],
+      "features": "日進市の「日進キャンパス」に管理栄養・看護・メディア造形が集まる。理系科目を活かせるのは管理栄養学部と看護学部で、化学・生物の基礎が得点源になる。",
+      "career": "管理栄養士・看護師・保健師などの資格職、デザイン・映像系は制作職。",
+      "references": [
+        {
+          "title": "名古屋学芸大学 入試情報",
+          "url": "https://www.nuas.ac.jp/admissions/"
+        },
+        {
+          "title": "名古屋学芸大学 公式サイト",
+          "url": "https://www.nuas.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "日程・科目・検定料は公式入試要項で確認する。"
+        ],
+        "sources": [
+          {
+            "title": "名古屋学芸大学 入試情報",
+            "url": "https://www.nuas.ac.jp/admissions/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nagoya-bunri",
+      "name": "名古屋文理大学",
+      "name_en": "Nagoya Bunri University",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県稲沢市",
+      "official_url": "https://www.nagoya-bunri.ac.jp/",
+      "admissions_url": "https://www.nagoya-bunri.ac.jp/admission/outline/",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3560/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "健康生活学部",
+          "departments": [
+            "健康栄養学科",
+            "フードビジネス学科"
+          ],
+          "description": "管理栄養士養成と食品ビジネス。化学・生物の基礎が直接問われる。"
+        },
+        {
+          "name": "情報文化学部",
+          "departments": [
+            "情報メディア学科"
+          ],
+          "description": "情報処理・メディア・データ活用。プログラミングの基礎を学ぶ。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試あり。",
+        "second_exam": "一般入試は学科試験型。募集人員が小規模なため倍率が読みにくい点に注意。",
+        "ratio": "学部・方式ごとに配点が異なる。",
+        "notes": "2027年度の方式別日程は公式の入試概要で確認すること。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "学科試験型。複数日程。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの成績で判定。"
+        },
+        {
+          "name": "総合型選抜",
+          "description": "面接・書類中心。"
+        }
+      ],
+      "features": "稲沢市に所在し、名古屋市西部・一宮方面から通学しやすい。管理栄養と情報メディアの2系統で、理系科目の素養が活きる。小規模校のため、募集人員と倍率を毎年確認する必要がある。",
+      "career": "管理栄養士・食品メーカー・情報系事務・Web制作など。",
+      "references": [
+        {
+          "title": "名古屋文理大学 入試概要",
+          "url": "https://www.nagoya-bunri.ac.jp/admission/outline/"
+        },
+        {
+          "title": "名古屋文理大学 公式サイト",
+          "url": "https://www.nagoya-bunri.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "方式別日程・募集人員は公式の入試概要で確認する。"
+        ],
+        "sources": [
+          {
+            "title": "名古屋文理大学 入試概要",
+            "url": "https://www.nagoya-bunri.ac.jp/admission/outline/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nagoya-sangyo-u",
+      "name": "名古屋産業大学",
+      "name_en": "Nagoya Sangyo University",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県尾張旭市",
+      "official_url": "https://www.nagoya-su.ac.jp/",
+      "admissions_url": "https://www.nagoya-su.ac.jp/admissions/",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3570/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "環境情報ビジネス学部",
+          "departments": [
+            "環境情報ビジネス学科"
+          ],
+          "description": "データ活用・SDGs・地域ビジネスを横断。数学・情報の基礎が活きる文理融合型。"
+        },
+        {
+          "name": "現代ビジネス学部",
+          "departments": [
+            "現代ビジネス学科"
+          ],
+          "description": "企業経営・観光・スポーツビジネス。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試あり。",
+        "second_exam": "一般入試は学科試験型に加え、面接を組み合わせた方式がある。",
+        "ratio": "方式により科目数が異なる。",
+        "notes": "2027年度の日程・科目は公式の入試情報で確認すること。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "学科試験型。"
+        },
+        {
+          "name": "総合型選抜",
+          "description": "面接・書類中心。データ活用やSDGsに関心がある場合に向く。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの成績で判定。"
+        }
+      ],
+      "features": "尾張旭市に所在。理工系に限定しない場合の現実的な選択肢で、データ活用・地域ビジネスを学べる。",
+      "career": "地域企業の企画・営業・情報系職。",
+      "references": [
+        {
+          "title": "名古屋産業大学 入試情報",
+          "url": "https://www.nagoya-su.ac.jp/admissions/"
+        },
+        {
+          "title": "名古屋産業大学 公式サイト",
+          "url": "https://www.nagoya-su.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "日程・科目は公式の入試情報で確認する。"
+        ],
+        "sources": [
+          {
+            "title": "名古屋産業大学 入試情報",
+            "url": "https://www.nagoya-su.ac.jp/admissions/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seijoh-u",
+      "name": "星城大学",
+      "name_en": "Seijoh University",
+      "tier": "SAFE",
+      "type": "私立",
+      "location": "愛知県東海市",
+      "official_url": "https://www.seijoh-u.ac.jp/",
+      "admissions_url": "https://www.seijoh-u.ac.jp/admission/",
+      "passnavi_url": "https://passnavi.obunsha.co.jp/univ/3580/top/",
+      "koromodai_record": null,
+      "science_faculties": [
+        {
+          "name": "リハビリテーション学部",
+          "departments": [
+            "理学療法学専攻",
+            "作業療法学専攻"
+          ],
+          "description": "理学療法士・作業療法士の資格職ルート。生物の基礎が活きる。"
+        },
+        {
+          "name": "経営学部",
+          "departments": [
+            "経営学科"
+          ],
+          "description": "企業経営・会計・スポーツマネジメント。"
+        }
+      ],
+      "exam_general": {
+        "common_test": "共通テスト利用入試あり。",
+        "second_exam": "一般入試は学科試験型。リハビリテーション学部は面接を課す方式がある。",
+        "ratio": "学部で配点が異なる。",
+        "notes": "2027年度の日程・科目は公式の入試要項で確認すること。"
+      },
+      "exam_methods": [
+        {
+          "name": "一般入試",
+          "description": "学科試験型。"
+        },
+        {
+          "name": "総合型選抜",
+          "description": "面接・書類中心。医療・健康または経営に関心がある場合。"
+        },
+        {
+          "name": "共通テスト利用入試",
+          "description": "共通テストの成績で判定。"
+        }
+      ],
+      "features": "東海市に所在し、知多半島・名古屋南部から通学しやすい。医療系資格（リハビリ）と経営の2系統。",
+      "career": "理学療法士・作業療法士、企業の経営・営業職。",
+      "references": [
+        {
+          "title": "星城大学 入試情報",
+          "url": "https://www.seijoh-u.ac.jp/admission/"
+        },
+        {
+          "title": "星城大学 公式サイト",
+          "url": "https://www.seijoh-u.ac.jp/"
+        }
+      ],
+      "latest_news": {
+        "year": "2027年度入試",
+        "items": [
+          "日程・科目は公式の入試要項で確認する。"
+        ],
+        "sources": [
+          {
+            "title": "星城大学 入試情報",
+            "url": "https://www.seijoh-u.ac.jp/admission/"
           }
         ]
       }
